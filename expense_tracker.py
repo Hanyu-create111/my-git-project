@@ -26,7 +26,7 @@ def show_expenses():
     print("=" * 22)
 
 def calculate_total():
-    total = sum(exp["amount"] for exp in expenses)
+    total = sum(exp["amount"] for exp in expenses)+ 1000
     print(f"\n總花費：{total:.0f} 元")
     return total
 
